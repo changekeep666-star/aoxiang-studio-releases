@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.34.211",
+  "version": "0.34.212",
   "minShellVersion": "0.34.207",
   "shellDepsHash": "bd07f2174a23dd23a31d83fc55406753b457e248789c23dc48d08b179d022dfa",
   "alembicHead": "c7e4a9b18f02",
@@ -67,14 +67,14 @@
     "f3d21ac90b17",
     "f6a41746c0de"
   ],
-  "notes": "v0.34.211 升级：接入统一视频生成协议与二进制参考素材上传，支持直连优先与免翻墙通道自动无缝切换；优化多端视频播放流畅度、大项目内存上限与服务启动稳定性；完善普通会员界面隔离与全栈安全防护。",
-  "publishedAt": "2026-12-03T19:03:25.783Z",
+  "notes": "v0.34.212 更新：正式打通「技能」提示词与风格模板全链路生效（分镜、剧本、生图、生视频与 AI 助手自动注入）；升级 MiniMax-H3 按次版支持 4/6/8/12/15/20/30 秒多时长出片、首尾帧分镜衔接及 4000 字提示词自动收紧；新增 Magi 2 短时长按次版（4–12秒）并同步升级 4–30 秒版规格与参考素材时长校验。",
+  "publishedAt": "2026-12-04T06:42:31.119Z",
   "hot": {
-    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.211/zaoxiang-hot-v0.34.211.zxhot",
-    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.211/zaoxiang-hot-v0.34.211.zxhot.sig",
-    "sha256": "2e5b131b3a8a4799e169efdd9714a77b0f34631545fc947f0f3bc3589c6e7af0",
-    "bytes": 9887308,
-    "signature": "p6aYQjgtc7LhuMFIIWCh+xWj/9LLMHkXsy59cZUWkvUlvz1XMufEMHLl4WRamDQegWS4MHNMcmzjDTUQOA08Cg==",
+    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.212/zaoxiang-hot-v0.34.212.zxhot",
+    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.212/zaoxiang-hot-v0.34.212.zxhot.sig",
+    "sha256": "5a9df4073ddf34b474d04135301823a4799588f69787d14b6f64e6f64c0f474f",
+    "bytes": 9962079,
+    "signature": "6q20twlz7Ge1ADapFRpTN+4HY9AE5FT9TCBYAq55lzW8n1TqTXFNe3xHszlBQiJ6vTIV7sZx4WVjb7nxj1MOCQ==",
     "fileCount": 72
   },
   "shells": {
@@ -103,5 +103,5 @@
       "signature": "PiqXoTiHGdIQ4R5xAmmORvDECpXEoox81mOhQ2I17KXtVC9pBpyT2eGrbz50743OqZcdXaK56/GEnBbQYuNXBw=="
     }
   },
-  "signature": "JkCJy3EbbQ39fYpEA+zFNyda9Dg4c+e4ZSztq+qE6rYVnJCeROT5vmU1+9MkkDcBf7d1v2fopzFgB1IK9o6oAg=="
+  "signature": "h4J+5yh6jMzmFECh/xeAAD+pGXcT7UMIUOk+a2Se5bP8Eo94XolHeiUJE5A3Y4LdJJsx63SMOEge1X3GtgbfCA=="
 }
