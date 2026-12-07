@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.34.214",
+  "version": "0.34.215",
   "minShellVersion": "0.34.207",
   "shellDepsHash": "bd07f2174a23dd23a31d83fc55406753b457e248789c23dc48d08b179d022dfa",
   "alembicHead": "c7e4a9b18f02",
@@ -67,14 +67,14 @@
     "f3d21ac90b17",
     "f6a41746c0de"
   ],
-  "notes": "v0.34.214 更新：1. 同步最新平台模型配置与视频参数校验（含 muse-video、omni-1.2-flash、seedance-2.5-满血-720p-按次 及多款新文本模型）；2. 修复剧本结构化输出与工具参数校验、跨账号密钥隔离及多设备会话稳定性；3. 全面优化桌面冷启动首屏速度、任务轮询渲染性能、分集规划读盘效率与面板级错误隔离。",
-  "publishedAt": "2026-12-05T19:40:59.650Z",
+  "notes": "修复分集规划保存失败的问题；修复 Windows 端用量统计时区解析异常，提升统计面板加载稳定性。",
+  "publishedAt": "2026-12-07T06:21:53.070Z",
   "hot": {
-    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.214/zaoxiang-hot-v0.34.214.zxhot",
-    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.214/zaoxiang-hot-v0.34.214.zxhot.sig",
-    "sha256": "96a1e82d2704682b3b44c3af6736da500ad3b2f030b99074a8041e5d63609a05",
-    "bytes": 10022096,
-    "signature": "EAJaO6QZG3aKoI2CEP07KPHw+uvgm4opNYcI72tLtKqpdFTkbA5Iz45NqjHD66VSR1j6KPCiyZW0+EJhqid2BA==",
+    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.215/zaoxiang-hot-v0.34.215.zxhot",
+    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.215/zaoxiang-hot-v0.34.215.zxhot.sig",
+    "sha256": "c4ec569219af666b9180c8498c552b939c36c7974c3351b7660da37ba4239f2a",
+    "bytes": 10027371,
+    "signature": "zDPy/VhnYFwSN61R8YJqefY0RXpfh8AmhrncSJQhCZ9R5yM5qbm2jSlzbRJbcLGJSEpRYcJ8iF6/5+7S4tHuAQ==",
     "fileCount": 72
   },
   "shells": {
@@ -103,5 +103,5 @@
       "signature": "21dEZzVE/1PlC+Fpw/l726BBOc/fUFbO5ZmPMniRa4Of7cwOpGx6VgZs/cQyJviQCRA4R//f3Vk2b0S+WdlPCQ=="
     }
   },
-  "signature": "An1YIXZ1xwg5HtuBAau3KA9t+T8FHar2bqFPsyPxC7pEfKA0QxfpNmATSdZKAzUErIzWMKc7Zo6e+fCIoj6MAA=="
+  "signature": "v9jMDtHXyVV2znK+ZtiuOvhWHmlc0llcJ+Tjf7ghjWK1GFPfNhSeO4AL557scgjrK1xuiLN8Oo5aaMxYgtd5DQ=="
 }
