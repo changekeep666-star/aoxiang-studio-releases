@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.34.215",
+  "version": "0.34.216",
   "minShellVersion": "0.34.207",
   "shellDepsHash": "bd07f2174a23dd23a31d83fc55406753b457e248789c23dc48d08b179d022dfa",
   "alembicHead": "c7e4a9b18f02",
@@ -67,14 +67,14 @@
     "f3d21ac90b17",
     "f6a41746c0de"
   ],
-  "notes": "修复分集规划保存失败的问题；修复 Windows 端用量统计时区解析异常，提升统计面板加载稳定性。",
-  "publishedAt": "2026-12-07T06:21:53.070Z",
+  "notes": "优化模型列表排序同步：管理员发布模型顺序后全端自动生效，并修复官方引擎模型列表顺序展示不一致的问题。",
+  "publishedAt": "2026-12-07T11:54:42.637Z",
   "hot": {
-    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.215/zaoxiang-hot-v0.34.215.zxhot",
-    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.215/zaoxiang-hot-v0.34.215.zxhot.sig",
-    "sha256": "c4ec569219af666b9180c8498c552b939c36c7974c3351b7660da37ba4239f2a",
-    "bytes": 10027371,
-    "signature": "zDPy/VhnYFwSN61R8YJqefY0RXpfh8AmhrncSJQhCZ9R5yM5qbm2jSlzbRJbcLGJSEpRYcJ8iF6/5+7S4tHuAQ==",
+    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.216/zaoxiang-hot-v0.34.216.zxhot",
+    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.216/zaoxiang-hot-v0.34.216.zxhot.sig",
+    "sha256": "be2d65c2304ed3c846c8a688d5f3a53852e10f95da9ac76445fb536132507a55",
+    "bytes": 10035280,
+    "signature": "MmoFrxl+bwct9e3aAHV3YorJOR64OMvxW2Wyi0otWz9VbgCh/PF6wxpS61BV3vhE+iZdFwQUeLuHcqGCCEKlCQ==",
     "fileCount": 72
   },
   "shells": {
@@ -103,5 +103,5 @@
       "signature": "21dEZzVE/1PlC+Fpw/l726BBOc/fUFbO5ZmPMniRa4Of7cwOpGx6VgZs/cQyJviQCRA4R//f3Vk2b0S+WdlPCQ=="
     }
   },
-  "signature": "v9jMDtHXyVV2znK+ZtiuOvhWHmlc0llcJ+Tjf7ghjWK1GFPfNhSeO4AL557scgjrK1xuiLN8Oo5aaMxYgtd5DQ=="
+  "signature": "PpOro9czgYP+N3fejYAsGAj2xvagDP+Ts6DEXZnPnAX1IE3v6pxSufIVosWrZwKT/zbOZBJjrxrc4kYM7ArnBw=="
 }
