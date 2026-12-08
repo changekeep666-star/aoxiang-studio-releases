@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.34.217",
+  "version": "0.34.218",
   "minShellVersion": "0.34.207",
   "shellDepsHash": "bd07f2174a23dd23a31d83fc55406753b457e248789c23dc48d08b179d022dfa",
   "alembicHead": "c7e4a9b18f02",
@@ -67,14 +67,14 @@
     "f3d21ac90b17",
     "f6a41746c0de"
   ],
-  "notes": "大幅优化软件流畅度与响应速度：模型配置升级为 1 小时本地缓存与后台静默同步，显著降低页面与对话卡顿；修复分集规划偶发请求超时及错误提示不明确的问题；全面加固流式对话渲染、数据库并发稳定性、任务调度、资产读写与付费防重发保护。",
-  "publishedAt": "2026-12-08T07:42:32.411Z",
+  "notes": "新增对话思考深度控制（自动/浅/中/深）与实时思考链流式展示，支持轻量任务自动提速及不兼容模型零报错平滑回退；优化对话输入框窄屏双行布局、键盘无障碍交互、模型配置同步稳定性与时间线性能。",
+  "publishedAt": "2026-12-08T12:21:19.436Z",
   "hot": {
-    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.217/zaoxiang-hot-v0.34.217.zxhot",
-    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.217/zaoxiang-hot-v0.34.217.zxhot.sig",
-    "sha256": "7588f592070a8777dc7de526dbf6d183981da0b27d54aa88d5883b057f261b8a",
-    "bytes": 10087317,
-    "signature": "GYzEtdwy8/TY0O5iLUq1iDKxdi6Ivq3qHoVm3J4NQHXd7wMVpRt1sqMAyMfhfLBxLdlEt+W3WkJgqiQazgLqAQ==",
+    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.218/zaoxiang-hot-v0.34.218.zxhot",
+    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.218/zaoxiang-hot-v0.34.218.zxhot.sig",
+    "sha256": "e94607349063750a3b51fe57b11910c7632097407e9e3034246c162a0a43aa39",
+    "bytes": 10111812,
+    "signature": "WgqGLkBJtpXJI6DXEvnimqp587ivWMATjCJtbjh7wwY9VDX5szo13+aoplK/Kn25oTV0Lrqka08Kai43BjNkCg==",
     "fileCount": 72
   },
   "shells": {
@@ -103,5 +103,5 @@
       "signature": "dhJ9y9RdwbbLGBUATWrS12lJJumWRTpxxrI60Zne971v04v6ufdUkMA4XIswGsHTGReItxN5bjDZJqxQJE6HBg=="
     }
   },
-  "signature": "rd50Nb1FOi5/SeAqIWzT/TjlixQBPa38ieu9Djemv1FQsQR3r23Frb7rmtkJY2wo/keBA5j/YhNXvyd2NZBCBg=="
+  "signature": "DBniXSY//8NiM6yPgRc+trp9ad6Kxc3teEILZfKVlW4R8Hk9PdWCCX9lyPs5Cu+3m/xNNUxp5fEit8d95mOPBA=="
 }
