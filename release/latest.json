@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.34.218",
+  "version": "0.34.219",
   "minShellVersion": "0.34.207",
   "shellDepsHash": "bd07f2174a23dd23a31d83fc55406753b457e248789c23dc48d08b179d022dfa",
   "alembicHead": "c7e4a9b18f02",
@@ -67,14 +67,14 @@
     "f3d21ac90b17",
     "f6a41746c0de"
   ],
-  "notes": "新增对话思考深度控制（自动/浅/中/深）与实时思考链流式展示，支持轻量任务自动提速及不兼容模型零报错平滑回退；优化对话输入框窄屏双行布局、键盘无障碍交互、模型配置同步稳定性与时间线性能。",
-  "publishedAt": "2026-12-08T12:21:19.436Z",
+  "notes": "优化代理与虚拟网络环境下的免翻墙连接稳定性：兼容主流 VPN 虚拟 DNS 与双栈解析，修复 Windows/macOS 系统代理协议异常与中途开关代理导致的连接失败，开启代理时自动加速响应，并将底层连接异常转为更清晰的中文诊断提示。",
+  "publishedAt": "2026-12-08T13:54:06.319Z",
   "hot": {
-    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.218/zaoxiang-hot-v0.34.218.zxhot",
-    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.218/zaoxiang-hot-v0.34.218.zxhot.sig",
-    "sha256": "e94607349063750a3b51fe57b11910c7632097407e9e3034246c162a0a43aa39",
-    "bytes": 10111812,
-    "signature": "WgqGLkBJtpXJI6DXEvnimqp587ivWMATjCJtbjh7wwY9VDX5szo13+aoplK/Kn25oTV0Lrqka08Kai43BjNkCg==",
+    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.219/zaoxiang-hot-v0.34.219.zxhot",
+    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.219/zaoxiang-hot-v0.34.219.zxhot.sig",
+    "sha256": "66cbf1f6eb35c1e8b626244fcb2c19a3b0d0d7d6cec19ae7aaaa90f26adcbc01",
+    "bytes": 10136657,
+    "signature": "ESnwMhnjgtIVFEqlF2cOymX+7ZdOub3aBl9JiyFNYsV6V2zShZTu3mmxAkMCIcg1zHPgYecjZYZuL19See7+Bw==",
     "fileCount": 72
   },
   "shells": {
@@ -103,5 +103,5 @@
       "signature": "dhJ9y9RdwbbLGBUATWrS12lJJumWRTpxxrI60Zne971v04v6ufdUkMA4XIswGsHTGReItxN5bjDZJqxQJE6HBg=="
     }
   },
-  "signature": "DBniXSY//8NiM6yPgRc+trp9ad6Kxc3teEILZfKVlW4R8Hk9PdWCCX9lyPs5Cu+3m/xNNUxp5fEit8d95mOPBA=="
+  "signature": "Sl6It5aSrmFFT6XXdEhmzK6xNt5T7NqVorV3p7b/GotsnY+RPAZvpjZnU5GShxZsrwSjmYkinJvXHHXDhLEpAA=="
 }
