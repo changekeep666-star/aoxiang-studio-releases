@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.34.219",
+  "version": "0.34.220",
   "minShellVersion": "0.34.207",
   "shellDepsHash": "bd07f2174a23dd23a31d83fc55406753b457e248789c23dc48d08b179d022dfa",
   "alembicHead": "c7e4a9b18f02",
@@ -67,41 +67,41 @@
     "f3d21ac90b17",
     "f6a41746c0de"
   ],
-  "notes": "优化代理与虚拟网络环境下的免翻墙连接稳定性：兼容主流 VPN 虚拟 DNS 与双栈解析，修复 Windows/macOS 系统代理协议异常与中途开关代理导致的连接失败，开启代理时自动加速响应，并将底层连接异常转为更清晰的中文诊断提示。",
-  "publishedAt": "2026-12-08T13:54:06.319Z",
+  "notes": "全面界面视觉与交互升级、现代浏览器引擎优化及全链路稳定性加固：升级登录页、工作台、设置页与创作中心视觉层级及五套暗亮主题一致性；优化代理环境与国内媒体直连加速、Windows 并发文件锁与覆盖安装体验、桌面更新原子回滚可靠性、视频播放与导演台交互细节及多语言提示，全面提升启动速度与运行稳定性。",
+  "publishedAt": "2026-12-13T05:34:51.292Z",
   "hot": {
-    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.219/zaoxiang-hot-v0.34.219.zxhot",
-    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.219/zaoxiang-hot-v0.34.219.zxhot.sig",
-    "sha256": "66cbf1f6eb35c1e8b626244fcb2c19a3b0d0d7d6cec19ae7aaaa90f26adcbc01",
-    "bytes": 10136657,
-    "signature": "ESnwMhnjgtIVFEqlF2cOymX+7ZdOub3aBl9JiyFNYsV6V2zShZTu3mmxAkMCIcg1zHPgYecjZYZuL19See7+Bw==",
+    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-hot-v0.34.220.zxhot",
+    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-hot-v0.34.220.zxhot.sig",
+    "sha256": "c660b1ce142d0fe35aa2f4d25e5549ce299427ff7762b4d33469363621acd497",
+    "bytes": 10193477,
+    "signature": "fkjZhAy9ZrQmcxUZBksZqgsYojHL1C2QEixXc1xr18hsd2Sv0O6lcHEPu0fq5ZSH76/FFeRdHLDScE+OzXYKCQ==",
     "fileCount": 72
   },
   "shells": {
     "darwin-arm64": {
-      "version": "0.34.217",
-      "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.217/zaoxiang-studio-0.34.217-darwin-arm64.dmg",
-      "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.217/zaoxiang-studio-0.34.217-darwin-arm64.dmg.sig",
-      "sha256": "7ecc4fbde9af3fe8a831c59d5f2794faceb9d0e05f3585f2137f827637a4b6a2",
-      "bytes": 246568635,
-      "signature": "NF1rtLcCrhwOac9MESv/Nfac2IkQemZx1/L+nlDSaBEc86q7WqJBmw1S6l9fVWEOym9xrhZf6uombYmRP5tICg=="
+      "version": "0.34.220",
+      "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-studio-0.34.220-darwin-arm64.dmg",
+      "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-studio-0.34.220-darwin-arm64.dmg.sig",
+      "sha256": "eb699d1714579b93bd28887acf3c3e75ea81b5cb880352c6d4adfbdbeafc54ae",
+      "bytes": 246709112,
+      "signature": "pfLw+VPD6LFVRYzbFsUiyehkUaispUV/eZHmZblRebwpRfsIuF5MJaPErLHkNh4zHkHGkmaR0QPT/tDgkAwECQ=="
     },
     "darwin-x64": {
-      "version": "0.34.217",
-      "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.217/zaoxiang-studio-0.34.217-darwin-x64.dmg",
-      "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.217/zaoxiang-studio-0.34.217-darwin-x64.dmg.sig",
-      "sha256": "bf7ab1626195d8b0646e94a3b2e73ebb1da573fec0779d5497360d15bc52ee28",
-      "bytes": 254908157,
-      "signature": "LREl5NHOf2PcOpaBcCUrbmPQ2hMWhpj3NFy8Qa8vs3g2f0t1Dv9rtO1l33zYvtf/dngtWRK6WkM1rlijzu57Bw=="
+      "version": "0.34.220",
+      "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-studio-0.34.220-darwin-x64.dmg",
+      "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-studio-0.34.220-darwin-x64.dmg.sig",
+      "sha256": "58aa9af7c021fe45e71a3cc3bfe889e7f5f37d0b65b7beded30e802230191922",
+      "bytes": 255026848,
+      "signature": "6Bym/Ol1fVylQMHupgvopjzUOneorqlXq8GQWjLR7ruNR8hLGNZcu1Tt33KHs7d3txYayhI2R5M0+Wx3sCcADA=="
     },
     "win32-x64": {
-      "version": "0.34.217",
-      "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.217/zaoxiang-studio-0.34.217-win32-x64.exe",
-      "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.217/zaoxiang-studio-0.34.217-win32-x64.exe.sig",
-      "sha256": "82f07753881e7f953309e6a07c5751da73aee73d54c14f1575f0bb5ad59fb442",
-      "bytes": 265383101,
-      "signature": "dhJ9y9RdwbbLGBUATWrS12lJJumWRTpxxrI60Zne971v04v6ufdUkMA4XIswGsHTGReItxN5bjDZJqxQJE6HBg=="
+      "version": "0.34.220",
+      "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-studio-0.34.220-win32-x64.exe",
+      "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-studio-0.34.220-win32-x64.exe.sig",
+      "sha256": "e2bfdc0d8863683069aa862edb68776ef44629e881f8e8f2bcee61338d141d61",
+      "bytes": 265467882,
+      "signature": "dVi2BFk5ncQJohjVZUWAG78Wd5VFTuR2cwsr4SINoEFrTsjm6shkZPrMa021PuaXGO4JNE1sBOohaUr+od/1CQ=="
     }
   },
-  "signature": "Sl6It5aSrmFFT6XXdEhmzK6xNt5T7NqVorV3p7b/GotsnY+RPAZvpjZnU5GShxZsrwSjmYkinJvXHHXDhLEpAA=="
+  "signature": "bJUkeLifiXFiXf+KkqRtJDWzlBFh6cAoJyhth+Q5uvnYy11gIBQBMenvWd3DZ4+y1MK2yFy8Sd7EgFML7cHyAQ=="
 }
