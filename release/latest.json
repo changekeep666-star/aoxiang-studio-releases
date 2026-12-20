@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "0.34.220",
+  "version": "0.34.222",
   "minShellVersion": "0.34.207",
   "shellDepsHash": "bd07f2174a23dd23a31d83fc55406753b457e248789c23dc48d08b179d022dfa",
-  "alembicHead": "c7e4a9b18f02",
+  "alembicHead": "d9a1e6c74b03",
   "alembicRevisions": [
     "0426endpointrefactor",
     "13dcd54b4a4d",
@@ -57,6 +57,7 @@
     "d4f8a2e19c03",
     "d4f8b1c73a20",
     "d67efd76058f",
+    "d9a1e6c74b03",
     "e13e987e2170",
     "e167b56a3e79",
     "e5a9c3d71b04",
@@ -67,14 +68,14 @@
     "f3d21ac90b17",
     "f6a41746c0de"
   ],
-  "notes": "全面界面视觉与交互升级、现代浏览器引擎优化及全链路稳定性加固：升级登录页、工作台、设置页与创作中心视觉层级及五套暗亮主题一致性；优化代理环境与国内媒体直连加速、Windows 并发文件锁与覆盖安装体验、桌面更新原子回滚可靠性、视频播放与导演台交互细节及多语言提示，全面提升启动速度与运行稳定性。",
-  "publishedAt": "2026-12-13T05:34:51.292Z",
+  "notes": "五款视频与图像模型接入与稳定性优化：完善模型默认清晰度与参考素材处理，修复首尾帧与任务参数校验问题，提升生成成功率和后台任务稳定性。",
+  "publishedAt": "2026-12-20T14:02:44.029Z",
   "hot": {
-    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-hot-v0.34.220.zxhot",
-    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.220/zaoxiang-hot-v0.34.220.zxhot.sig",
-    "sha256": "c660b1ce142d0fe35aa2f4d25e5549ce299427ff7762b4d33469363621acd497",
-    "bytes": 10193477,
-    "signature": "fkjZhAy9ZrQmcxUZBksZqgsYojHL1C2QEixXc1xr18hsd2Sv0O6lcHEPu0fq5ZSH76/FFeRdHLDScE+OzXYKCQ==",
+    "url": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.222/zaoxiang-hot-v0.34.222.zxhot",
+    "sigUrl": "https://github.com/changekeep666-star/aoxiang-studio-releases/releases/download/v0.34.222/zaoxiang-hot-v0.34.222.zxhot.sig",
+    "sha256": "4a59ecfb205fdf89fcaa90b8a61a267d0495bf23919d9be95376c1a6a8a6ddf9",
+    "bytes": 10216698,
+    "signature": "uzYt2bems70q4BG3knaBvo3NWY+gQXg3itLkTEfTzgaH2prCPgNVN89ZDduGNbyLKdO15WcrcW39GOr9liEZBQ==",
     "fileCount": 72
   },
   "shells": {
@@ -103,5 +104,5 @@
       "signature": "dVi2BFk5ncQJohjVZUWAG78Wd5VFTuR2cwsr4SINoEFrTsjm6shkZPrMa021PuaXGO4JNE1sBOohaUr+od/1CQ=="
     }
   },
-  "signature": "bJUkeLifiXFiXf+KkqRtJDWzlBFh6cAoJyhth+Q5uvnYy11gIBQBMenvWd3DZ4+y1MK2yFy8Sd7EgFML7cHyAQ=="
+  "signature": "3Wn7qn2U84OTbSqnqHySObFe++9aoVA9C6J5ha7Tv+42NIVr/49GHk+tNp94NfC10KRu+6px1k0JlPuB4aMjAA=="
 }
